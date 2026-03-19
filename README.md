@@ -1,2 +1,3 @@
-# mini-code-reviewer-rb1w
-A automated code review tool for modern development workflows
+# Mini Code Reviewer Rb1W
+
+A automated code review tool for modern development workflows.
